@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.goodtime01.twa",
+      "sha256_cert_fingerprints": [
+        "41:10:0B:CB:44:2E:68:E0:00:96:34:62:D5:67:77:74:AD:8B:C1:67:11:E5:1B:86:4A:E8:77:6C:9B:28:D0:C0"
+      ]
+    }
+  }
+]
